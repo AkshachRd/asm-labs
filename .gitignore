@@ -5,6 +5,9 @@
 # Executable files
 *.exe
 
+# Output files
+*.out
+
 # Assembled output
 *.bin
 *.com
@@ -18,12 +21,6 @@
 # Linker output
 *.ilk
 *.pdb
-
-# Build artifacts
-build.txt
-
-# Windows batch temp
-*.bat
 
 # Debug files
 *.dbg
