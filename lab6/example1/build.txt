@@ -1,0 +1,7 @@
+nasm -fwin32 stack_sum.asm
+
+nasm -fwin32 asm_io.asm
+
+gcc -m32 -c driver.c -o driver.obj
+
+gcc -m32 -o stack_sum stack_sum.obj asm_io.obj driver.obj
